@@ -1,6 +1,6 @@
-# D-6 Canonical Repo Split — proposed, pending Daniel adoption
-Daniel directed "Clean up D6" 2026-12-22. This document records the
-cleanup split; final adoption is Daniel's merge word on these PRs.
+# D-6 Canonical Repo Split — ADOPTED 2026-12-22
+Daniel directed "Clean up D6" and merged both PRs 2026-12-22
+(evidence-core 0355142, op-evidence-001 5529137). Split adopted.
 
 - **Spec + vectors canonical home: `op-evidence-001`** (this repo)
   - OP-EVIDENCE-001 Rev 0.2 draft (existing), Rev 0.4 sections supplement
