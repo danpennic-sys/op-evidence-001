@@ -1,6 +1,6 @@
 # OP-EVIDENCE-001 Rev 0.5 — Framework-Neutral Evidence Contract
 
-**Status: DRAFT Rev 0.5. Whole-document approval pending Daniel.**
+**Status: APPROVED Rev 0.5. Whole-document approval by Daniel, 2026-12-22.**
 Consolidated 2026-12-22 at Daniel's direction ("Rev 0.5") from Rev 0.3
 (source docx SHA-256 `b5a46acb…2d453`), the Rev 0.4 sections supplement
 (2026-12-21), D-3 field names (fixed 2026-12-21), and decisions D-1
@@ -14,13 +14,15 @@ Approval scopes, exact:
   Its internal status line predates D-4–D-9 approval and is stale;
   the file is not edited, so its hash stands.
 - D-3 field names fixed in draft 2026-12-21 (names selected by Lux,
-  reversible by Daniel until whole-document approval).
+  approved as part of whole-document approval 2026-12-22).
 - D-4, D-5, D-7, D-8, D-9 approved 2026-12-21. D-6 adopted by
   Daniel's merges 2026-12-22 (evidence-core `0355142`,
   op-evidence-001 `5529137`).
-- D-1, D-2 founder selections 2026-12-06, pending whole-document
-  approval. New Rev 0.5 format requirements R-5.1.5, R-7.1.6,
-  R-9.2.6 are **proposed**, not approved.
+- D-1, D-2 founder selections 2026-12-06, approved as part of
+  whole-document approval 2026-12-22. Rev 0.5 format requirements
+  R-5.1.5, R-7.1.6, R-9.2.6 approved as part of the whole
+  2026-12-22. Approval of this text is not implementation
+  conformance: register NV items remain not yet verified.
 - Nothing here is technical authority, repository proof, or a
   conformance claim. PASS means consistency under the stated rules,
   not identity, truth, approval, enforceability, or trusted time.
@@ -35,7 +37,7 @@ Rev 0.5 consolidates all sections into one text, D-3 names inline,
 single numbering (Rev 0.3 numbering retained throughout: R-6.2.5 is
 hash recomputation, R-6.2.6 is opaque-artifact reference; R-6.1.9
 restored), stale status lines corrected, Appendix A register updated
-with §12 evidence pointers, minimal record formats proposed for
+with §12 evidence pointers, minimal record formats approved as part of the whole for
 ratification, checkpoint, and provenance keys.
 
 ## 1. Purpose and Scope
@@ -255,8 +257,8 @@ adopted): spec + vectors in `op-evidence-001`, implementation in
 ## 13. Decisions
 | ID | Decision | State |
 |---|---|---|
-| D-1 | Constant prefix R-6.2.3, type/schema hashed | Founder selection 2026-12-06, pending whole-doc approval |
-| D-2 | Corrupt separate, terminal | Founder selection 2026-12-06, pending whole-doc approval |
+| D-1 | Constant prefix R-6.2.3, type/schema hashed | Founder selection 2026-12-06, approved in whole 2026-12-22 |
+| D-2 | Corrupt separate, terminal | Founder selection 2026-12-06, approved in whole 2026-12-22 |
 | D-3 | Field names §4 | Fixed in draft 2026-12-21 |
 | D-4 | Withdrawn/Superseded terminal, appended | Approved 2026-12-21 |
 | D-5 | Full history wins, additive checkpoints | Approved 2026-12-21 |
@@ -266,7 +268,7 @@ adopted): spec + vectors in `op-evidence-001`, implementation in
 | D-9 | Post-break unverified flag, re-anchor | Approved 2026-12-21 |
 
 ## Appendix A. Requirement Register
-65 requirements (43 Rev 0.3 + 19 Rev 0.4 + 3 proposed Rev 0.5).
+65 requirements (43 Rev 0.3 + 19 Rev 0.4 + 3 Rev 0.5, all approved as text 2026-12-22; NV = not yet verified).
 Evidence pointers are checkable locations, not conformance claims.
 NV = not yet verified.
 | IDs | Count | Status / evidence |
@@ -309,4 +311,4 @@ hash + break, clearing unverified flag forward only. Checkpoint:
 additive snapshot, never deletion. PASS: consistency under stated
 rules; not identity, truth, approval, enforceability, trusted time.
 
-End of Draft Rev 0.5. Whole-document approval pending Daniel.
+End of Rev 0.5. APPROVED by Daniel 2026-12-22 (text approval; NV items remain not yet verified).
